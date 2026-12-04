@@ -19,8 +19,6 @@ Welcome to my GitHub profile! Here is a list of my active projects that I enjoy 
   A Dizcard private server written in PHP
 - [**PigletHunt**](https://github.com/PiggyHunt/PigletHunt)  
   The first open-source private server for the abandoned Steam game PIGGY: Hunt
-- [**PigletHunt-Beamable**](https://github.com/PiggyHunt/PigletHunt-Beamable)  
-  The first open-source private server for the abandoned Steam game PIGGY: Hunt
 
 ---
 
